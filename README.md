@@ -63,6 +63,19 @@ This project explores fundamental networking concepts relevant to Blue Team oper
 
 It was developed as part of my continuous learning in cybersecurity and Python programming.
 
+## Execution Example
+
+The following screenshot demonstrates TCP
+communication between the client and server
+in a local laboratory environment.
+
+- Server listening on 127.0.0.1:9998.
+- Client sending a request.
+- Server receiving data.
+- Client receiving an ACK response.
+
+![TCP Connection Test](tcp_connection_test.png)
+
 ## Future Improvements
 
 - Connection logging.
